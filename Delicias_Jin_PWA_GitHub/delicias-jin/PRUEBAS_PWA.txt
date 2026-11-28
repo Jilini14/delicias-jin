@@ -1,8 +1,0 @@
-RESULTADOS DE COMPROBACIONES TÉCNICAS
-- Node.js --check: sw.js y todos los JS, sin errores de sintaxis.
-- Python: manifiesto válido, iconos PNG 192x192 y 512x512, siete HTML con referencias locales existentes y manifiesto enlazado.
-- Simulación Node.js del service worker con archivos del proyecto (no es un navegador real):
-PASS https://ejemplo.invalid/ | 66 archivos, 12 productos, imágenes, páginas y parámetros, fallback offline, API y POST excluidos
-PASS https://ejemplo.invalid/delicias-jin/ | 66 archivos, 12 productos, imágenes, páginas y parámetros, fallback offline, API y POST excluidos
-- Chromium: intento de apertura local bloqueado (ERR_BLOCKED_BY_ADMINISTRATOR). No se obtuvieron capturas reales de la PWA, no se verificó la instalación en un navegador y no se ejecutó Lighthouse.
-- HTTPS/GitHub Pages: publicación pendiente en la cuenta del estudiante.
