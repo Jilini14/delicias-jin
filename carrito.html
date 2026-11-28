@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es" data-theme="light"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Guarda tus postres favoritos y ajusta las cantidades de tu carrito."><meta name="theme-color" content="#fff6f1">
+<title>Carrito y favoritos | Delicias Jin</title>
+<link rel="icon" href="img/favicon-48.png" type="image/png">
+<link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<script src="js/productos-data.js" defer></script><script src="js/main.js" defer></script><script src="js/carrito.js" defer></script>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/pwa.css">
+<script src="js/pwa-config.js" defer></script><script src="js/pwa.js" defer></script>
+</head><body data-page="carrito"><a href="#main-content" class="skip-link">Saltar al contenido</a><header id="site-header" class="site-header"></header>
+<main id="main-content"><section class="page-intro container"><p class="eyebrow">Mis dulces elecciones</p><h1>Tu rincón <em>favorito</em></h1><p>Organiza tus antojos y, si deseas, solicita una cotización sin pagar en línea.</p></section><section class="container cart-page"><div class="cart-tabs" role="tablist" aria-label="Carrito y favoritos"><button type="button" id="cart-tab" class="cart-tab is-selected" role="tab" aria-controls="cart-panel" aria-selected="true">🛒 Mi carrito</button><button type="button" id="favorites-tab" class="cart-tab" role="tab" aria-controls="favorites-panel" aria-selected="false">♡ Mis favoritos</button></div><div id="cart-panel" role="tabpanel"></div><div id="favorites-panel" role="tabpanel" hidden></div></section><dialog id="checkout-dialog" class="checkout-dialog quote-dialog" aria-labelledby="quote-title">
+  <div class="dialog-emoji" aria-hidden="true">🍰</div><h2 id="quote-title">Solicita una cotización</h2>
+  <p>Cuéntanos cómo localizarte. Guardaremos una solicitud con folio; <strong>no se efectúan cobros ni se confirma un pedido automáticamente</strong>.</p>
+  <form id="quote-form">
+    <div class="form-field"><label for="quote-name">Nombre completo *</label><input id="quote-name" name="nombre" type="text" minlength="3" maxlength="80" autocomplete="name" required></div>
+    <div class="form-field"><label for="quote-email">Correo electrónico *</label><input id="quote-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+    <div class="form-field"><label for="quote-phone">Teléfono (opcional)</label><input id="quote-phone" name="telefono" type="tel" maxlength="25" autocomplete="tel" placeholder="10 dígitos"></div>
+    <div class="form-field"><label for="quote-notes">Notas del pedido (opcional)</label><textarea id="quote-notes" name="notas" rows="3" maxlength="600" placeholder="Fecha, personalización, dudas…"></textarea></div>
+    <div class="form-field"><label class="check-row consent"><input id="quote-accept" name="acepto" type="checkbox" required><span>Acepto que mis datos se utilicen para responder a esta solicitud. *</span></label></div>
+    <div class="honeypot" aria-hidden="true"><label for="quote-website">Página web</label><input id="quote-website" name="website" autocomplete="off" tabindex="-1"></div>
+    <p class="quote-note">Los importes mostrados son referenciales y se confirmarán al responder. No proporciones datos bancarios.</p>
+    <div id="quote-status" class="form-status" role="status" aria-live="polite" hidden></div>
+    <div class="quote-actions"><button class="btn btn-outline" id="close-checkout" type="button">Cerrar</button><button class="btn btn-primary" id="send-quote" type="submit">Enviar solicitud</button></div>
+  </form>
+</dialog></main>
+<footer id="site-footer" class="site-footer"></footer><div id="toast-host" class="toast-host" aria-live="polite"></div><noscript><div class="noscript">Para usar el catálogo interactivo, activa JavaScript en tu navegador.</div></noscript>
+</body></html>
