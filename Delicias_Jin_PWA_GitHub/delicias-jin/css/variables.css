@@ -1,0 +1,16 @@
+/* Identidad visual de Delicias Jin: crema, frambuesa y dorado suave. */
+:root {
+  color-scheme: light;
+  --page:#fffaf4;--surface:#fffefc;--surface-soft:#fff1e9;--surface-strong:#f8e5d8;
+  --text:#3f2926;--muted:#78645c;--heading:#3c2421;--accent:#a34e4d;--accent-hover:#823939;
+  --accent-light:#fbe7e0;--line:#eadbd2;--footer:#3f2926;--footer-text:#f9eee9;
+  --shadow:0 16px 45px rgba(93,52,43,.075);--shadow-hover:0 22px 48px rgba(93,52,43,.15);
+  --radius:20px;--radius-lg:32px;--max:1220px;--ease:200ms ease;
+}
+html[data-theme="dark"] {
+  color-scheme:dark;
+  --page:#201917;--surface:#2e2320;--surface-soft:#392a25;--surface-strong:#4a332d;
+  --text:#f9eee9;--muted:#d4bfb5;--heading:#fff7ee;--accent:#ecb0a1;--accent-hover:#f8c5b9;
+  --accent-light:#543a35;--line:#624840;--footer:#161110;--footer-text:#f8e8e3;
+  --shadow:0 16px 45px rgba(0,0,0,.16);--shadow-hover:0 22px 52px rgba(0,0,0,.3);
+}

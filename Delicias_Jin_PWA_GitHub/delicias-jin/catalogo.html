@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es" data-theme="light"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explora todos los postres y filtra por categoría, precio, popularidad o favoritos."><meta name="theme-color" content="#fff6f1">
+<title>Catálogo de postres | Delicias Jin</title>
+<link rel="icon" href="img/favicon-48.png" type="image/png">
+<link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+<script src="js/productos-data.js" defer></script><script src="js/main.js" defer></script><script src="js/catalogo.js" defer></script>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/pwa.css">
+<script src="js/pwa-config.js" defer></script><script src="js/pwa.js" defer></script>
+</head><body data-page="catalogo"><a href="#main-content" class="skip-link">Saltar al contenido</a><header id="site-header" class="site-header"></header>
+<main id="main-content">
+<section class="page-intro container"><p class="eyebrow">Nuestro rincón más dulce</p><h1>Catálogo de <em>postres</em></h1><p>Elige algo rico para hoy. Busca, filtra y encuentra tu próxima debilidad.</p></section>
+<section class="container catalog-layout"><aside class="filter-panel" aria-label="Filtros de productos"><div class="filter-title"><h2>Filtrar postres</h2><span aria-hidden="true">☷</span></div><div class="filter-field"><label for="search-products">Buscar un antojo</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="search-products" type="search" placeholder="Chocolate, fresa, vainilla..." autocomplete="off" maxlength="100"></div></div><div class="filter-field"><label for="filter-category">Categoría</label><select id="filter-category" aria-label="Categoría"></select></div><div class="filter-field"><label for="filter-price">Precio máximo: <strong id="price-label"></strong></label><input type="range" id="filter-price" min="40" max="200" value="200" step="5"><div class="range-labels"><span>$40</span><span>$200+</span></div></div><div class="filter-field"><label for="filter-sort">Ordenar por</label><select id="filter-sort"><option value="popular">Más populares</option><option value="precio-asc">Precio: menor a mayor</option><option value="precio-desc">Precio: mayor a menor</option><option value="nombre">Nombre: A–Z</option></select></div><div class="filter-checks"><label class="check-row"><input type="checkbox" id="filter-stock"> <span>Solo disponibles</span></label><label class="check-row"><input type="checkbox" id="filter-favorites"> <span>Solo mis favoritos</span></label></div><button id="reset-filters" class="btn btn-outline btn-block" type="button">Limpiar filtros</button></aside><div class="catalog-content"><div class="catalog-toolbar"><div><span class="eyebrow">Fotografías proporcionadas por la marca</span><h2>Todos los postres</h2><p class="catalog-disclaimer">Los precios publicados son de referencia; confirma importe y disponibilidad al solicitar una cotización.</p></div><div class="result-chip" id="result-count" aria-live="polite">Cargando postres...</div></div><div class="product-grid" id="catalog-grid"></div><div class="empty-state" id="empty-results" hidden><div class="empty-emoji">🔎</div><h2>No encontramos ese postre</h2><p>Prueba con otra categoría, palabra o rango de precio.</p><button class="btn btn-primary" type="button" id="reset-empty-filters">Restablecer filtros</button></div></div></section>
+</main>
+<footer id="site-footer" class="site-footer"></footer><div id="toast-host" class="toast-host" aria-live="polite"></div><noscript><div class="noscript">Para usar el catálogo interactivo, activa JavaScript en tu navegador.</div></noscript>
+</body></html>
